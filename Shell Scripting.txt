@@ -1,0 +1,77 @@
+1. default variable
+echo "who is this"
+read name
+echo "well his is $name"
+
+2. password reader
+read -s -p "Enter your password(dont tell anyone)" password
+echo -e "\n\n password is:$password"
+
+3. myinfo
+#!/bin/bash
+
+read -p "Who are you? " name
+read -p "What is your surname? " surname
+read -p "Where are you from? " address
+
+echo "So $name $surname, you are from $address."
+
+
+4. addition.sh
+#!/bin/bash
+a=10
+b=20
+echo "$a + $b =$(($a+$b))"
+
+5. addition 2
+#!/bin/bash
+
+echo  "$1 + $2 =$(($1+$2))"
+
+6.positional can_vote 
+
+#!/bin/bash
+
+if [ $2 -ge  18 ]
+then
+echo "$1 at age $2 please vote"
+else
+echo "$1 at age $2 please play adn enjoy"
+fi
+
+7. positional arguments
+echo "total arguments $#"
+echo "Arguments are $*"
+echo "Name of file is $0"
+echo "Arguments 1 is  $1"
+echo "Arguments 2 is $2"
+
+8. conditional statements
+#!/bin/bash
+
+read -p "enter 2 numbers" no1 no2
+if [ $no1 -gt $no2 ]
+then
+echo "$no1 is greater than $no2"
+else
+echo "$no2 is greater than $no1"
+fi
+
+
+
+9. for loop
+
+#!/bin/bash
+
+for i in {1..10..1}
+do
+echo -n "$i, "
+done
+
+for word in this is so much fun to try new things
+do
+echo "word is:$word"
+done
+
+
+
